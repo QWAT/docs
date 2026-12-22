@@ -1,3 +1,5 @@
+.. _features-guide:
+
 QWAT / TEKSI drinking water module
 ==================================
 
