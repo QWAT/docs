@@ -178,7 +178,7 @@ https://docs.transifex.com/client/config/.
 
 What is the path of the source file? locale/en.php
 
-Next, we’ll need a path expression pointing to the location of the
+Next, we'll need a path expression pointing to the location of the
 translation files (whether they exist yet or not) associated with
 the source file. You should include <lang> as a
 wildcard for the language code.

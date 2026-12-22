@@ -1,10 +1,10 @@
-Structuration du réseau d’Eau Potable sur QWAT
+Structuration du réseau d'Eau Potable sur QWAT
 ==============================================
 
-Ordre de saisie des différents type d’objets
+Ordre de saisie des différents type d'objets
 --------------------------------------------
 
-La mise à jour sur QWAT se fait dans l’ordre suivant:
+La mise à jour sur QWAT se fait dans l'ordre suivant:
 
 * 1) Points de construction `qwat_od.node`, pour tous les:
 
@@ -12,7 +12,7 @@ La mise à jour sur QWAT se fait dans l’ordre suivant:
     * Té
     * Bouchon
     * Changement de matériau
-    * Changement d’année
+    * Changement d'année
     * Changement de diamètre
 
 * 2) Création des conduites `qwat_od.pipe`, pour toutes les:
@@ -22,9 +22,9 @@ La mise à jour sur QWAT se fait dans l’ordre suivant:
     * Conduites de branchement
     * Conduites de branch. secondaire
     * Conduites de transport
-    * Conduites d’arrosage
+    * Conduites d'arrosage
 
-* 3) Création des pièces d’installation `qwat_od.vw_element_part`, pour tous les:
+* 3) Création des pièces d'installation `qwat_od.vw_element_part`, pour tous les:
 
     * Croix
     * Changement de pente
@@ -32,12 +32,12 @@ La mise à jour sur QWAT se fait dans l’ordre suivant:
     * Manchon
     * Collier de prise
     * Bouchon
-    * Bouches d’arrosage
+    * Bouches d'arrosage
     * Autres pièces diverses
 
-* 4) Création des points d’introduction, pour tous les: 
+* 4) Création des points d'introduction, pour tous les: 
 
-   * Points d’introduction
+   * Points d'introduction
 
 * 5) Création des vannes `qwat_od.valve`, pour toutes les:
 
@@ -68,7 +68,7 @@ Directive de saisie des conduites
 
 .. warning:: Cette partie est susceptible de changer en fonction du développement de QWAT. Le projet étant inité par les communes vaudoises (CH), elle se base sur les directives du SIRE. En la matière, il existe plusieurs numérisations possibles des réseaux d'eaux. Des modifications pourront être apportées suivant l'évolution du projet et des règles en vigueur.
 
-La saisie du réseau doit être effectuée en respectant les directives fixées par SIRE, selon les exemples ci‐après.
+La saisie du réseau doit être effectuée en respectant les directives fixées par SIRE, selon les exemples ci-après.
 
 .. image:: img/SIRE.png
 

@@ -146,7 +146,7 @@ Join a translation team
 +++++++++++++++++++++++
 After you set up your account, visit the `QWAT project <https://www.transifex.com/qwat/qwat-doc/dashboard/>`_ to become a translator for a language.
 
-The project page lists languages that have translation projects. If your target language is listed, click on the name of the language to go to the language’s page. An example of choosing the French translation project follows.
+The project page lists languages that have translation projects. If your target language is listed, click on the name of the language to go to the language's page. An example of choosing the French translation project follows.
 
 Translating with Transifex
 ++++++++++++++++++++++++++
