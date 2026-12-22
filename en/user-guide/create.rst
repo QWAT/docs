@@ -367,7 +367,7 @@ Il est recommandé de remplir au minimum les champs suivants:
     * Exploitant
 
 Création des câbles de télégestion
----------------------------------
+----------------------------------
 
 Pour créer de nouveaux câbles de télégestion, il faut sélectionner la couche « Câbles de télégestion »
 qui se trouve dans le groupe « Réseau ». Nous devons ensuite basculer en mode édition
