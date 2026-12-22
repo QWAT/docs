@@ -87,7 +87,7 @@ My change demand has been considered valid. What is next ?
 I can write the patch myself, what do I do ?
 ````````````````````````````````````````````
 
-* Read the `developer's guide <developer_>`_
+* Read the `developer's guide <developer-guide_>`_
 * Write the patch
 * send a pull request to the qwat-data-model repository
 * commiters will review and merge it
@@ -112,9 +112,9 @@ I want someone to write the modifications, what is the process ?
 I want to add some custom fields/table to the model, how do I do ?
 ``````````````````````````````````````````````````````````````````
 
-* See `the Developer's Guide <developer_>`_ and `customization guidelines <../developer-guide/local_customizations.html>`_
+* See `the Developer's Guide <developer-guide_>`_ and `customization guidelines <../developer-guide/local_customizations.html>`_
 
-.. _developer: ../developer-guide/index.html
+.. _developer-guide: ../developer-guide/index.html
 
 
 Documentation
