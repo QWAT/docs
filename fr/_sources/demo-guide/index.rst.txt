@@ -1,3 +1,5 @@
+.. _demo-guide:
+
 Demo data and project
 =====================
 

@@ -1,4 +1,4 @@
-.. _developer:
+.. _developer-guide:
 
 Developer's guide
 =================

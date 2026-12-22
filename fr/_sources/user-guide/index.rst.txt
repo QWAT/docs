@@ -1,6 +1,6 @@
 .. _user-guide:
 
-QWAT User Guide
+User Guide
 ===============
 
 This represents a guide on how to collect data in QWAT (digitizing), edit existing data and use various tools.

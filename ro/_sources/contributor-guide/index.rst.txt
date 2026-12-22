@@ -1,3 +1,5 @@
+.. _contributor-guide:
+
 Contributor's guide
 ===================
 
@@ -5,7 +7,7 @@ How to contribute to QWAT and collaborate with developers.
 
 This guide is dedicated to anyone willing to contribute to QWAT. From sending a data sample to giving advices on features, or contributing to documentation, you will find useful informations here.
 
-If you want to go further, you can look at `the Developer's Guide <developer_>`_ 
+If you want to go further, you can look at `the Developer's Guide <developer-guide_>`_ 
 
 Prerequisites
 -------------

@@ -1,4 +1,6 @@
-QWAT Installation Guide
+.. _installation-guide:
+
+Installation Guide
 =======================
 
 
